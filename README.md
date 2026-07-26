@@ -1,7 +1,8 @@
 # 🎵 MewC Player
 
 Desktop-class music library browser with a Safari-style internal web browser — browse local FLAC/DSF collections or surf any website through the built-in proxy.
-PLAY WITH FOOBAR2000+BEEFWEB PLUGIN(PORT 8880 BASED)
+- PLAY WITH FOOBAR2000+BEEFWEB PLUGIN(PORT 8880 BASED)
+- (test lyrics-plugin shall start with command line:npx NetExxxMuxxcApi)
 
 <img width="2558" height="1239" alt="image" src="https://github.com/user-attachments/assets/4fdccb75-5dcb-422c-8d0a-54a0d5b5c559" />
 
