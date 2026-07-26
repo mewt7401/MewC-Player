@@ -1,6 +1,7 @@
 # 🎵 MewC Player
 
 Desktop-class music library browser with a Safari-style internal web browser — browse local FLAC/DSF collections or surf any website through the built-in proxy.
+PLAY WITH FOOBAR2000+BEEFWEB PLUGIN(PORT 8880 BASED)
 
 <p align="center">
   <img src="public/favicon.png" width="96" alt="MewC Player" />
