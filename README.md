@@ -1,4 +1,4 @@
-# 🎵 MewC Player
+# MewC Player - A foobar2000+beefweb web-terminal modern controller.
 
 Desktop-class music library browser with a Safari-style internal web browser — browse local FLAC/DSF collections or surf any website through the built-in proxy.
 - PLAY WITH FOOBAR2000+BEEFWEB PLUGIN(PORT 8880 BASED)
