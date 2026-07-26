@@ -5,6 +5,7 @@ Desktop-class music library browser with a Safari-style internal web browser —
 <p align="center">
   <img src="public/favicon.png" width="96" alt="MewC Player" />
 </p>
+<img width="2558" height="1239" alt="image" src="https://github.com/user-attachments/assets/4fdccb75-5dcb-422c-8d0a-54a0d5b5c559" />
 
 ## ✨ Features
 
